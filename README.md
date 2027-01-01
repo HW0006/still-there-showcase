@@ -9,8 +9,12 @@ Robots, cars and games use AI to clean up grainy pictures. I built a check that 
 
 機器人、汽車和遊戲都用 AI 把有雜訊的畫面清乾淨。我做了一個檢查工具，專門抓 AI 把會絆倒人的東西也清掉的時候，就像打掃時把鑰匙也丟了。普通 AI 清掉了大部分危險物；我的第一版被自己的規則擋下，第二版通過了測試前定好的每一條標準。別人的 AI 也能接進來檢查，還能用在病房以外的地方。
 
+I also tried the check on tools people really use. NVIDIA's cleaner kept 15 of 16 hazards, and the alarm caught the one it lost. Intel's cleaner, used the normal way, did as well as mine. These were simulated rooms, with no robot.
+
+我也用大家真的在用的工具試過。NVIDIA 的清畫面 AI，16 個危險物留下 15 個，警報抓到弄丟的那個。Intel 的照正常方式用，和我的一樣好。這些都是模擬的房間，沒有機器人。
+
 **Limits / 限制:** drawn rooms, small pictures, mostly tiny things; not a safety certificate. 畫出來的房間、小圖、主要是很小的東西；不是安全認證。
 
 Summary only; the code is private. Questions are welcome in Issues. 這裡只有摘要，程式碼是私人的。有問題歡迎留在 Issues。
 
-Heidi Wang, December 31, 2026, with Claude as a coding partner. Credits: PyTorch, Blender, Kajiya, Ronneberger et al., Chaitanya et al., Inigo Quilez. Licence: CC BY-NC-ND 4.0.
+Heidi Wang, December 31, 2026, with Claude as a coding partner. Credits: PyTorch, Blender, Kajiya, Ronneberger et al., Chaitanya et al., Inigo Quilez, Intel Open Image Denoise, NVIDIA ovrtx and OptiX, OpenUSD. Updated January 1, 2027. Licence: CC BY-NC-ND 4.0.

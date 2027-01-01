@@ -3,7 +3,9 @@
 **The picture is clean. Is the danger still there?** → [Open the page](https://hw0006.github.io/still-there-showcase/)
 **畫面變乾淨了。危險還在嗎？** → [打開頁面](https://hw0006.github.io/still-there-showcase/)
 
-![A warm hospital room drawn by my program, with a cord still visible on the floor](img/hospital-cord-careful.jpg)
+![Illustration: an IV tube on a wet hospital floor at dawn, and a care robot that has not noticed it](img/film.jpg)
+
+*Illustration. The real test pictures are on the page. 示意圖，真正的測試畫面在頁面上。*
 
 Robots, cars and games use AI to clean up grainy pictures. I built a check that catches it when the AI cleans away something you could trip on, like a tidy-up that throws out your keys. The ordinary AI wiped away most of the dangers. My first version was held back by my own rules; the second passed every limit I had set before testing. Other people's AI can be plugged in too, and it covers places beyond the hospital.
 
@@ -13,4 +15,4 @@ Robots, cars and games use AI to clean up grainy pictures. I built a check that 
 
 Summary only; the code is private. Questions are welcome in Issues. 這裡只有摘要，程式碼是私人的。有問題歡迎留在 Issues。
 
-Heidi Wang, December 31, 2026, with Claude as a coding partner. Credits: PyTorch, Kajiya, Ronneberger et al., Chaitanya et al., Inigo Quilez. Licence: CC BY-NC-ND 4.0.
+Heidi Wang, December 31, 2026, with Claude as a coding partner. Credits: PyTorch, Blender, Kajiya, Ronneberger et al., Chaitanya et al., Inigo Quilez. Licence: CC BY-NC-ND 4.0.

@@ -3,9 +3,7 @@
 **The picture is clean. Is the danger still there?** → [Open the page](https://hw0006.github.io/still-there-showcase/)
 **畫面變乾淨了。危險還在嗎？** → [打開頁面](https://hw0006.github.io/still-there-showcase/)
 
-![Illustration: an IV tube on a wet hospital floor at dawn, and a care robot that has not noticed it](img/film.jpg)
-
-*Illustration. The real test pictures are on the page. 示意圖，真正的測試畫面在頁面上。*
+![Illustration: a friendly robot pours tea for a group of people around a table at sunset](img/together.jpg)
 
 Robots, cars and games use AI to clean up grainy pictures. I built a check that catches it when the AI cleans away something you could trip on, like a tidy-up that throws out your keys. The ordinary AI wiped away most of the dangers. My first version was held back by my own rules; the second passed every limit I had set before testing. Other people's AI can be plugged in too, and it covers places beyond the hospital.
 
